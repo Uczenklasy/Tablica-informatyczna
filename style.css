@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    background-color: lightgreen;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.formularz span {
+    border-style: solid;
+    border-color: blue;
+    font-size: 22px;
+    padding: 3px;
+}
+
+.tresc1 {
+    text-align: start;
+}
+
+.tresc2 {
+    text-align: end;
+}
+#html {
+    float: left;
+    margin-left: 5px;
+    width:max-content;
+}
+
+.nag_html {
+    margin-left:15px;
+}
+
+.tabelka1 {
+    border-style: solid;
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    background-color: wheat;
+    padding-left: 5px;
+}
+
+#js {
+    float: right;
+    margin-right: 5px;
+    width:max-content;
+}
+
+.tabelka2 {
+    border-style: solid;
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    background-color: wheat;
+    padding-right: 5px;
+}
